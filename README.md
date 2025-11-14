@@ -37,7 +37,7 @@ I aim to become a **Cloud + AI Engineer**, blending scalable infrastructure with
 ## 📫 Contact Me
 
 Let's connect and collaborate on cool projects!  
-[![Gmail Badge](https://img.shields.io/badge/-mallikarjuna.sindiri@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:mohit5999k@gmail.com)  
+[![Gmail Badge](https://img.shields.io/badge/-mohit5999k@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:mohit5999k@gmail.com)  
 
 ---
 
